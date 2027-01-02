@@ -1,0 +1,16 @@
+metric             val    test
+accuracy         0.993   0.840
+sensitivity      0.996   0.995
+specificity      0.985   0.581
+precision        0.995   0.798
+f1               0.995   0.886
+auroc            0.999   0.939
+metric          at 0.5   tuned
+accuracy         0.840   0.878
+sensitivity      0.995   0.995
+specificity      0.581   0.684
+precision        0.798   0.840
+f1               0.886   0.911
+[[160  74]
+ [  2 388]]
+
